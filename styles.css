@@ -2,6 +2,10 @@
     font-family: "Myfont";
     src: url('Myfont-Regular.ttf') format('truetype');
 }
+@font-face {
+    font-family: "VCR";
+    src: url('VCR_OSD_MONO_1.001.ttf') format('truetype');
+}
 
 h1, h2, span, div, .navbar
 {
@@ -23,6 +27,7 @@ body {
     linear-gradient(to right, rgba(59, 130, 246, 0.2) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(59, 130, 246, 0.2) 1px, transparent 1px);
   background-size: 30px 30px;
+  overflow-x: hidden;
 }
 .navbar{
     font-size: 1.5em;
@@ -39,8 +44,8 @@ body {
     }
 }
 
-#about{
-    height: 100vh;
+#about, #team, #contact{
+    min-height: 100vh;
     width: 100vw;
 } 
 
@@ -83,6 +88,10 @@ body {
 }
 
 #team{
+    padding: 5%;
+}
+
+#teamContainer{
     margin-bottom: 1em;
     padding: 5%;
     padding-bottom: 10px;
@@ -92,8 +101,7 @@ body {
     background-size: 30px 30px;
     border-radius: 10px;
     box-shadow: 0 0 5px 5px rgba(0, 0, 0, 0.2);
-    width: 80%;
-    
+
     h1{
         width: 100%;
         text-align: center;
@@ -126,5 +134,95 @@ body {
     }
     .teampicture{
         width: 100%;
+    }
+}
+#game-trailer{
+
+    .award{
+        img{
+            width: 25%;
+            margin: 2em 0;
+        }
+    }
+    width: 100%;
+    video{
+        width: 100%;
+    }
+
+    .game-description{
+        text-align: left;
+    }
+    #game-details{
+        width: 100vw;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.8);
+        position: fixed;
+        z-index: 9999;
+        top: 0; left: 0;
+        display: none;
+
+        #header{             
+            #close-details{
+                position: fixed;
+                top: -20px; right: 20px;
+                font-size: 2em;
+                
+            }
+            h1, h2, a{
+                font-family: 'VCR', sans-serif;
+            }
+            div{
+                font-family:Arial, Helvetica, sans-serif;
+                font-weight: 300;
+            }
+
+            a{
+                margin: 2em 0;
+            }
+            text-align: center;
+            padding: 5em;
+            background-color: rgb(7, 18, 40);
+            display: inline-block;
+            position: absolute;
+            min-width: 80%;
+            left: 50%; top: 50%;
+            border-radius: 20px;
+            transform: translate(-50%, -50%);
+            box-shadow: 0 0 15px 15px rgba(0, 0, 0, .75);
+            color: white;
+        }
+    }
+}
+
+#contact{
+    text-align:center;
+    padding: 5%;
+    
+    .container-fluid{   
+        top: 50%;
+            
+        form{
+            input, textarea, button{
+                font-family:sans-serif;
+                font-size: 1em;
+                width: 60%;
+                margin: 10px 0;
+
+                border: 2px solid black;
+                border-radius: 5px;
+                padding: 10px;
+            }
+            textarea{
+                min-height: 10em;
+            }
+
+            button{
+                border-bottom: 6px solid black;                
+            }
+            button:focus{
+                border-bottom: 2px solid black;
+                transform: translateY(4px);
+            }
+        }
     }
 }

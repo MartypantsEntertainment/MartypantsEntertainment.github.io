@@ -27,10 +27,10 @@
           <a class="nav-link" href="#team">Team</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Press Play</a>
+          <a class="nav-link" href="#game-trailer">Press Play</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#">Contact</a>
+          <a class="nav-link" href="#contact">Contact</a>
         </li>
       </ul>
     </div>
@@ -48,58 +48,125 @@
     </div>
 
     <div id="team" class="container-fluid">
-        <div class="row">
-            <div class="col-12">
-                <h1>MEET THE TEAM</h1>
-            </div>
-        </div>
-        <div class="row teammembers">
-            <div class="col-md-6 col-lg-4 col-sm-6 col-xs-6 teammember">
-                <div class="row teammemberheader">
-                    <div class="col-6">
-                        <img src="images/Nash.png" alt="" class="teampicture">
-                    </div>
-                    <div class="col-6  d-flex flex-column justify-content-center">
-                        <h2>NASHMIA</h2>
-                        <h3>party leader</h3>
-                    </div>
-                </div>
-                <div class="row teammemberdescription">
-                    Nashmia brings in over 8 years of experience in the industry. She wears all sorts of hats as the team leader and founder. She fondly misses the golden age of games before AI took over, and yearns to go back to making games the way they were meant to be made.
+        <div id="teamContainer">
+            <div class="row">
+                <div class="col-12">
+                    <h1>MEET THE TEAM</h1>
                 </div>
             </div>
-             <div class="col-md-6 col-lg-4 col-sm-6 col-xs-6 teammember">
-                <div class="row teammemberheader">
-                    <div class="col-6">
-                        <img src="images/Joe.png" alt="" class="teampicture">
+            <div class="row teammembers">
+                <div class="col-md-6 col-lg-4 col-sm-6 col-xs-6 teammember">
+                    <div class="row teammemberheader">
+                        <div class="col-6">
+                            <img src="images/Nash.png" alt="" class="teampicture">
+                        </div>
+                        <div class="col-6  d-flex flex-column justify-content-center">
+                            <h2>NASHMIA</h2>
+                            <h3>party leader</h3>
+                        </div>
                     </div>
-                    <div class="col-6 d-flex flex-column justify-content-center">
-                        <h2>JOE</h2>
-                        <h3>lore whiz</h3>
-                    </div>
-                </div>
-                <div class="row teammemberdescription">
-                    Writing and design genius, Joe has decades of experience as a product lead in the real world. Now, he writes impeccable lore for MartyPants,
-                designs puzzles to be pieced togther and let's his feline overlords rule over him in his free time.</div>
-            </div>
-             <div class="col-md-6 col-lg-4  col-sm-6 col-xs-6 teammember">
-                <div class="row teammemberheader">
-                    <div class="col-6">
-                        <img src="images/Em.png" alt="" class="teampicture">
-                    </div>
-                    <div class="col-6  d-flex flex-column justify-content-center">
-                        <h2>EMILY</h2>
-                        <h3>scare genius</h3>
+                    <div class="row teammemberdescription">
+                        Nashmia brings in over 8 years of experience in the industry. She wears all sorts of hats as the team leader and founder. She fondly misses the golden age of games before AI took over, and yearns to go back to making games the way they were meant to be made.
                     </div>
                 </div>
-                <div class="row teammemberdescription">
-                    If you want to know what makes horror games tick, you ask Emily. With her degree in English Literature and an eye for detail, she dissects games to find the core that makes them work.
-                    NOTHING fazes her, mind you. She plays the scariest games without even flinching.    
+                <div class="col-md-6 col-lg-4 col-sm-6 col-xs-6 teammember">
+                    <div class="row teammemberheader">
+                        <div class="col-6">
+                            <img src="images/Joe.png" alt="" class="teampicture">
+                        </div>
+                        <div class="col-6 d-flex flex-column justify-content-center">
+                            <h2>JOE</h2>
+                            <h3>lore whiz</h3>
+                        </div>
+                    </div>
+                    <div class="row teammemberdescription">
+                        Writing and design genius, Joe has decades of experience as a product lead in the real world. Now, he writes impeccable lore for MartyPants,
+                    designs puzzles to be pieced togther and let's his feline overlords rule over him in his free time.</div>
+                </div>
+                <div class="col-md-6 col-lg-4  col-sm-6 col-xs-6 teammember">
+                    <div class="row teammemberheader">
+                        <div class="col-6">
+                            <img src="images/Em.png" alt="" class="teampicture">
+                        </div>
+                        <div class="col-6  d-flex flex-column justify-content-center">
+                            <h2>EMILY</h2>
+                            <h3>scare genius</h3>
+                        </div>
+                    </div>
+                    <div class="row teammemberdescription">
+                        If you want to know what makes horror games tick, you ask Emily. With her degree in English Literature and an eye for detail, she dissects games to find the core that makes them work.
+                        NOTHING fazes her, mind you. She plays the scariest games without even flinching.    
+                    </div>
                 </div>
             </div>
         </div>
     </div>
+
+    <div id="game-trailer" onclick="toggleDetails()">        
+        <video class="scroll-video" src="Press Play - Teaser video.mp4" autoplay muted playsinline loop preload="metadata"></video>
+        <div id="game-details">
+            <div id="header">
+                <a class="btn btn-primary square-btn" id="close-details" onclick="toggleDetails()">x</a>
+                <div class="row">
+                    <div class="col-12">
+                        <h1>Press Play</h1>
+                    </div>
+                </div>
+                <div class="row award">
+                    <div class="col-12">
+                        <img src="images/Award.png" alt="">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <a href="https://p4nash.itch.io/press-play" class="btn btn-primary">Play the Prototype on itch.io</a>
+                    </div>
+                </div>
+                <div class="row game-description">
+                    <div class="col-12">
+                        <div>A horror game about exploring and finding VHS tapes that uncover dark truths. The tapes call to you, will you answer?</div>
+                        <br>
+                        <div>What started as a quick game jam prototype in 2024 is now evolving into a full-fledged horror experience. You get a call that your parents have passed away, and you can sell their belongings to pay off your debt. Explore, price and resell heirlooms and iconic items from your childhood. Find secret tapes along the way that uncover your family's dark history. Can you escape the curse?</div>
+                        <br>
+                        <div>We are working very hard at bringing this massive update to you. The new demo will include:</div>
+                        <ul>
+                            <li>An explorable manor location set in 2007, with the ground floor unlocked.</li>
+                            <li>A reseller simulation mechanic. You must find, fix and sell valuable items on the web.</li>
+                            <li>Almost every item is interactable. You can sell almost anything.</li>
+                            <li>Main storyline with multiple endings.</li>
+                            <li>Fully immersive VHS tapes to watch, interact with to uncover the truth.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact" class="d-flex align-items-center">
+        <div  class="container-fluid">
+            <div class="row">
+                <div class="col-12">
+                    <h1>CONTACT</h1>
+                </div>
+                    <form action="https://formsubmit.co/nashmia-riaz@hotmail.com" method="POST">                    
+                        <div class="col-12">
+                            <input type="text" name="name" placeholder="Your Name*" required>
+                        </div>
+                        <div class="col-12">
+                            <input type="email" name="email" placeholder="Your Email*" required>
+                        </div>
+                        <div class="col-12">
+                            <textarea name="message" placeholder="Your Message*" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit">Send</button>
+                        </div>
+                </form>
+            </div>
+        </div>  
+    </div>
 </body>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <script src="script.js"></script>
 </html>
