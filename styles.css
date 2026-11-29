@@ -161,7 +161,9 @@ body {
         top: 0; left: 0;
         display: none;
 
-        #header{             
+        #game-details-content{       
+            max-height: 80%;
+            overflow-y: scroll;      
             #close-details{
                 position: fixed;
                 top: -20px; right: 20px;
